@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="imgs/card_crop.png" width="50%"/>
+  <img src="https://i.ibb.co/xtXvHyfX/card-crop.webp" width="50%"/>
   <br>
 </p>
 
